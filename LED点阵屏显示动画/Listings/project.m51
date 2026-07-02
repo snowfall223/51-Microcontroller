@@ -1,0 +1,162 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        04/19/2026  15:08:50  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+D:\KEIL5\C51\BIN\BL51.EXE .\Objects\main.obj TO .\Objects\project PRINT (.\Listings\project.m51) RAMSIZE (256)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\Objects\main.obj (MAIN)
+  D:\KEIL5\C51\LIB\C51S.LIB (?C_STARTUP)
+  D:\KEIL5\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  .\Objects\project (MAIN)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0028H     UNIT         ?DT?MAIN
+            DATA    0030H     0004H     UNIT         _DATA_GROUP_
+            IDATA   0034H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+            CODE    0003H     008CH     UNIT         ?C_C51STARTUP
+            CODE    008FH     0039H     UNIT         ?PR?MAIN?MAIN
+            CODE    00C8H     002DH     UNIT         ?PR?__74HC595_WRITEBYTE?MAIN
+            CODE    00F5H     002CH     UNIT         ?C_INITSEG
+            CODE    0121H     0022H     UNIT         ?PR?_MATRIXLED_SHOWCOLUMN?MAIN
+            CODE    0143H     0019H     UNIT         ?PR?_DELAY?MAIN
+
+
+
+OVERLAY MAP OF MODULE:   .\Objects\project (MAIN)
+
+
+SEGMENT                                  DATA_GROUP 
+  +--> CALLED SEGMENT                  START    LENGTH
+------------------------------------------------------
+?C_C51STARTUP                          -----    -----
+  +--> ?PR?MAIN?MAIN
+  +--> ?C_INITSEG
+
+?PR?MAIN?MAIN                          0030H    0002H
+  +--> ?PR?_MATRIXLED_SHOWCOLUMN?MAIN
+
+?PR?_MATRIXLED_SHOWCOLUMN?MAIN         -----    -----
+  +--> ?PR?__74HC595_WRITEBYTE?MAIN
+  +--> ?PR?_DELAY?MAIN
+
+?PR?_DELAY?MAIN                        0032H    0002H
+
+
+
+SYMBOL TABLE OF MODULE:  .\Objects\project (MAIN)
+BL51 BANKED LINKER/LOCATER V6.22                                                      04/19/2026  15:08:50  PAGE 2
+
+
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  C:00C8H         PUBLIC        __74HC595_WriteByte
+  D:00B0H         PUBLIC        P3
+  D:0008H         PUBLIC        Animation
+  C:008FH         PUBLIC        main
+  C:0121H         PUBLIC        _MatrixLED_ShowColumn
+  B:00B0H.5       PUBLIC        RCK
+  B:00B0H.6       PUBLIC        SCK
+  B:00B0H.4       PUBLIC        SER
+  C:0143H         PUBLIC        _Delay
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        xms
+  -------         DO            
+  D:0032H         SYMBOL        i
+  D:0033H         SYMBOL        j
+  -------         ENDDO         
+  C:0143H         LINE#         11
+  C:0143H         LINE#         12
+  C:0143H         LINE#         13
+  C:014DH         LINE#         14
+  C:014DH         LINE#         16
+  C:0150H         LINE#         17
+  C:0153H         LINE#         19
+  C:0153H         LINE#         20
+  C:0156H         LINE#         21
+  C:0159H         LINE#         22
+  C:015BH         LINE#         23
+  -------         ENDPROC       _DELAY
+  -------         PROC          __74HC595_WRITEBYTE
+  D:0005H         SYMBOL        Byte
+  -------         DO            
+  D:0003H         SYMBOL        i
+  -------         ENDDO         
+  C:00C8H         LINE#         26
+  C:00CAH         LINE#         27
+  C:00CAH         LINE#         29
+  C:00CCH         LINE#         30
+  C:00CCH         LINE#         31
+  C:00E8H         LINE#         32
+  C:00EAH         LINE#         33
+  C:00ECH         LINE#         34
+  C:00F0H         LINE#         35
+  C:00F2H         LINE#         36
+  C:00F4H         LINE#         37
+  -------         ENDPROC       __74HC595_WRITEBYTE
+  -------         PROC          _MATRIXLED_SHOWCOLUMN
+  D:0002H         SYMBOL        Column
+  D:0004H         SYMBOL        Data
+  C:0121H         LINE#         39
+  C:0123H         LINE#         40
+  C:0123H         LINE#         41
+BL51 BANKED LINKER/LOCATER V6.22                                                      04/19/2026  15:08:50  PAGE 3
+
+
+  C:0128H         LINE#         42
+  C:0138H         LINE#         43
+  C:013FH         LINE#         44
+  C:0142H         LINE#         45
+  -------         ENDPROC       _MATRIXLED_SHOWCOLUMN
+  -------         PROC          MAIN
+  -------         DO            
+  D:0001H         SYMBOL        i
+  D:0030H         SYMBOL        Offset
+  D:0031H         SYMBOL        Count
+  -------         ENDDO         
+  C:008FH         LINE#         55
+  C:008FH         LINE#         56
+  C:008FH         LINE#         57
+  C:0095H         LINE#         58
+  C:0097H         LINE#         59
+  C:0099H         LINE#         61
+  C:0099H         LINE#         62
+  C:0099H         LINE#         63
+  C:009BH         LINE#         64
+  C:009BH         LINE#         65
+  C:00AAH         LINE#         66
+  C:00AEH         LINE#         67
+  C:00B0H         LINE#         68
+  C:00B7H         LINE#         69
+  C:00B7H         LINE#         70
+  C:00BAH         LINE#         71
+  C:00BCH         LINE#         72
+  C:00C3H         LINE#         73
+  C:00C3H         LINE#         74
+  C:00C6H         LINE#         75
+  C:00C6H         LINE#         76
+  C:00C6H         LINE#         77
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MAIN
+
+Program Size: data=53.0 xdata=0 code=348
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

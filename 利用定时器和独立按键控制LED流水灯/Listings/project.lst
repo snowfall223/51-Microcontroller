@@ -1,0 +1,59 @@
+C51 COMPILER V9.54   PROJECT                                                               04/14/2026 15:00:30 PAGE 1   
+
+
+C51 COMPILER V9.54, COMPILATION OF MODULE PROJECT
+OBJECT MODULE PLACED IN .\Objects\project.obj
+COMPILER INVOKED BY: D:\Keil5\C51\BIN\C51.EXE project.c OPTIMIZE(8,SPEED) BROWSE DEBUG OBJECTEXTEND PRINT(.\Listings\pro
+                    -ject.lst) TABS(2) OBJECT(.\Objects\project.obj)
+
+line level    source
+
+   1          #include <REGX52.H>
+   2          #include "Delay.h"
+   3          
+   4          unsigned char Key()
+   5          {
+*** ERROR C132 IN LINE 5 OF project.c: 'Key': not in formal parameter list
+*** ERROR C141 IN LINE 5 OF project.c: syntax error near '{'
+   6            unsigned char KeyNumber=0;
+*** ERROR C244 IN LINE 6 OF project.c: 'KeyNumber': can't initialize, bad type or class
+*** ERROR C132 IN LINE 6 OF project.c: 'KeyNumber': not in formal parameter list
+   7            
+   8            if(P3_0==0){Delay(20);while(P3_0==0);Delay(20);KeyNumber=1;}
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near 'if'
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near '20'
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near 'while'
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near '20'
+*** ERROR C141 IN LINE 8 OF project.c: syntax error near '}'
+   9            if(P3_1==0){Delay(20);while(P3_1==0);Delay(20);KeyNumber=2;}
+*** ERROR C141 IN LINE 9 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 9 OF project.c: syntax error near '20'
+*** ERROR C141 IN LINE 9 OF project.c: syntax error near 'while'
+*** ERROR C141 IN LINE 9 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 9 OF project.c: syntax error near '20'
+*** ERROR C279 IN LINE 9 OF project.c: 'KeyNumber': multiple initialization
+*** ERROR C141 IN LINE 9 OF project.c: syntax error near '}'
+  10            if(P3_2==0){Delay(20);while(P3_2==0);Delay(20);KeyNumber=3;}
+*** ERROR C141 IN LINE 10 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 10 OF project.c: syntax error near '20'
+*** ERROR C141 IN LINE 10 OF project.c: syntax error near 'while'
+*** ERROR C141 IN LINE 10 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 10 OF project.c: syntax error near '20'
+*** ERROR C279 IN LINE 10 OF project.c: 'KeyNumber': multiple initialization
+*** ERROR C141 IN LINE 10 OF project.c: syntax error near '}'
+  11            if(P3_3==0){Delay(20);while(P3_3==0);Delay(20);KeyNumber=4;}
+*** ERROR C141 IN LINE 11 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 11 OF project.c: syntax error near '20'
+*** ERROR C141 IN LINE 11 OF project.c: syntax error near 'while'
+*** ERROR C141 IN LINE 11 OF project.c: syntax error near '==', expected ')'
+*** ERROR C141 IN LINE 11 OF project.c: syntax error near '20'
+*** ERROR C279 IN LINE 11 OF project.c: 'KeyNumber': multiple initialization
+*** ERROR C141 IN LINE 11 OF project.c: syntax error near '}'
+  12            
+  13            return KeyNumber;
+  14          }
+*** ERROR C141 IN LINE 14 OF project.c: syntax error near '}'
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  33 ERROR(S)
